@@ -1,16 +1,62 @@
-# React + Vite
+# Chol Ruben Maken — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website for **Ustaz Chol Ruben Maken**, Principal of Elite High School, Juba, South Sudan. Educator, nation builder, and community leader.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React** — component-based UI
+- **Vite** — fast dev server and build tool
+- **Tailwind CSS v3** — utility-first styling
+- **Framer Motion** — scroll-triggered animations
+- **React Icons** — icon library
 
-## React Compiler
+## Design System
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Token | Value |
+|---|---|
+| Background | `#0A0A0A` (ink black) |
+| Accent | `#B91C1C` (deep red) |
+| Off-white sections | `#F5F5F0` |
+| Heading font | Inter Black — uppercase |
+| Body font | Inter |
+| Decorative font | Caveat (polaroid label) |
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+  components/
+    Navbar.jsx       # Fixed nav — transparent on hero, white when scrolled
+    Hero.jsx         # Full-bleed photo hero with click-to-view modal
+    About.jsx        # Bio, stats, polaroid-framed photo
+    Education.jsx    # Reverse-chronological academic timeline
+    Experience.jsx   # Role history with CURRENT badges
+    Gallery.jsx      # Masonry photo grid with lightbox
+    Footer.jsx       # Brand, navigation, institutions, social links
+    PhotoModal.jsx   # Shared full-screen photo modal
+  App.jsx
+  index.css
+public/
+  photos/            # All portrait and event photos
+```
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173).
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+Output goes to `dist/`.
+
+## Credits
+
+Built by [Chol Daniel](https://choldaniel.com/) · React · Vite · Tailwind CSS
